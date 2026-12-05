@@ -36,7 +36,8 @@ diretamente no navegador ou publicadas em qualquer serviço de hospedagem estát
 
 - navegação entre páginas;
 - layout responsivo para desktop, tablet e celular;
-- identidade visual consistente;
+- identidade visual escura com acentos azuis e superfícies em relevo sutil;
+- animações de revelação ao rolar a página, respeitando a preferência por movimento reduzido;
 - páginas individuais para cada serviço;
 - imagens otimizadas em arquivos locais;
 - links externos com abertura segura;
@@ -129,7 +130,8 @@ Atualize a busca caso o nome ou a localização do estabelecimento seja alterado
 ### Identidade visual
 
 Cores, tipografia, espaçamento e regras responsivas estão centralizados em
-[`style.css`](style.css).
+[`style.css`](style.css). As animações de revelação são controladas por
+[`reveal.js`](reveal.js).
 
 ## Compatibilidade
 
